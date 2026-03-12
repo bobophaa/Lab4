@@ -1,0 +1,210 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#f4f4f4;
+color:#333;
+line-height:1.6;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+/* HEADER */
+
+.site-header{
+background:#540165;
+color:rgb(255, 255, 255);
+padding:15px 26px;
+}
+
+.brand{
+font-size:24px;
+margin-bottom:10px;
+}
+
+.menu{
+list-style:none;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.menu a{
+color:white;
+font-size:15px;
+}
+
+.menu a:hover{
+color:#3fa9ff;
+}
+
+/* HOME SECTION */
+
+.home-section{
+padding:60px 20px;
+background:rgb(201, 203, 213);
+
+box-shadow: 2px 2px 1px rgb(133, 133, 133);
+}
+
+.home-section h2{
+font-size:28px;
+color: green;
+margin-bottom:10px;
+}
+
+.home-section p{
+color:#666;
+margin-bottom:20px;
+}
+
+.home-photo img{
+border-radius:50%;
+border:4px solid #eee;
+}
+
+/* GENERAL SECTION */
+
+section{
+max-width:1000px;
+margin:auto;
+padding:50px 20px;
+}
+
+section h2{color: green;
+margin-bottom:15px;
+font-size:26px;
+}
+
+/* SKILLS */
+
+.skill-items{
+padding-left:20px;
+line-height:1.8;
+}
+
+
+/* PROJECT */
+.myproject{
+   
+    display: flex;
+    justify-content: space-between;
+    
+
+}.myproject .box1{
+    padding: 10px;
+  
+    box-shadow: 3px 3px 3px rgb(228, 228, 228);
+    width: 30%;
+    height: 300px;
+
+}
+.myproject .box1 img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.myproject .box1 button{
+    padding: 10px;
+    background-color: orangered;
+    color: white;
+    border: none
+
+}
+
+
+
+
+
+/* FORM */
+
+.input-box{
+margin-bottom:20px;
+}
+
+label{
+display:block;
+margin-bottom:5px;
+font-weight:bold;
+}
+
+input,
+textarea{
+width:100%;
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.buttons{
+display:flex;
+gap:10px;
+}
+
+.send-btn{
+background:#3fa9ff;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.clear-btn{
+background:#ddd;
+border:none;
+padding:10px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+.site-footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.links{
+margin-top:10px;
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.links a:hover{
+color:#3fa9ff;
+}
+
+/* TABLET */
+
+@media (min-width:768px){
+
+.site-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.menu{
+flex-direction:row;
+gap:20px;
+}
+
+.home-section{
+display:flex;
+align-items:center;
+justify-content:c
+}
